@@ -5,7 +5,7 @@ export const APP_DATA = {
   site: {
     name: "IETE-PCE",
     fullName: "Institution of Electronics and Telecommunication Engineers",
-    description: "Excellence in Engineering",
+    description: "Learn · Innovate · Collaborate",
     logo: {
       url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095597/IETE_LOGO_Red_xirien.png',
       alt: 'IETE-PCE Logo',
@@ -13,7 +13,7 @@ export const APP_DATA = {
       fallback: '🏢'
     },
     hero: {
-      url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752391267/iete_full_y0ia3p.jpg',
+      url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1759567457/iete_committeeEditwww_al5whz.jpg',
       alt: 'IETE-PCE Campus and Innovation',
       aspectRatio: '16:9',
       fallback: '🖼️'
@@ -24,7 +24,7 @@ export const APP_DATA = {
       aspectRatio: '4:3',
       fallback: '🖼️'
     }
-  },
+  } ,
 
   // Faculty Members - All fields are optional except name
   faculty: [
@@ -45,7 +45,7 @@ export const APP_DATA = {
       officeHours: "Mon-Fri, 10:00 AM - 12:00 PM",
       courses: ["Advanced Digital Signal Processing", "VLSI Design Methodology", "Research Methodology"],
       image: {
-        url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1754114245/hod_swqhz5.png',
+        url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1760026026/IMG_20251005_112951_vjvqgm.jpg',
         alt: 'Dr. Avinash Vaidya - HOD',
         aspectRatio: '3:4',
         fallback: '👤'
@@ -85,13 +85,13 @@ export const APP_DATA = {
   // Committee Members - All fields are optional except name
   committee: {
     groupPhoto: {
-      url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752391600/COREE_mjgrza.jpg',
+      url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761308458/WhatsApp_Image_2025-10-24_at_17.48.45_yyobas.jpg',
       alt: 'IETE-PCE Committee Team Photo',
       aspectRatio: '16:9',
       fallback: '📸',
-      title: "IETE-PCE Core Team 2024-25",
+      title: "IETE-PCE Head Team 2025",
       description: "Our dedicated team working towards excellence in electronics and telecommunications.",
-      year: "2024-25"
+      year: "2025"
     },
     members: [
       {
@@ -106,7 +106,7 @@ export const APP_DATA = {
         achievements: ["Best Student Leader 2024", "IEEE Young Professional Award"],
         linkedIn: "https://linkedin.com/in/saniya-mahadik",
         image: {
-          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752390952/Saniya_Mahadik_flrvje.jpg',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761308458/WhatsApp_Image_2025-10-24_at_17.48.44_aoxep5.jpg',
           alt: 'Saniya Mahadik - President',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -120,7 +120,7 @@ export const APP_DATA = {
         year: "BTech",
         bio: "Supporting the chapter's growth and organizing technical events.",
         image: {
-          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752390951/Shravani_Margaj_ijzeh6.jpg',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761319199/WhatsApp_Image_2025-10-24_at_20.47.41_mhm1lw.jpg',
           alt: 'Shravani Margaj - Vice President',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -134,7 +134,7 @@ export const APP_DATA = {
         specialization: "Communication Systems",
         year: "BTech",
         image: {
-          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752390951/Riddhi_Samarth_zphwc5.jpg',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761308964/WhatsApp_Image_2025-10-24_at_17.55.25_fltfcr.jpg',
           alt: 'Riddhi Samarth - Secretary',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -152,6 +152,18 @@ export const APP_DATA = {
           aspectRatio: '3:4',
           fallback: '👤'
         },
+        enabled: true
+      },
+      {
+        id: 12,
+        name: "",
+        position: "Vice Secretary",
+        enabled: true
+      },
+      {
+        id: 13,
+        name: "",
+        position: "Vice Treasurer",
         enabled: true
       },
       {
@@ -173,7 +185,7 @@ export const APP_DATA = {
         position: "Content Head",
         year: "BTech",
         image: {
-          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752390970/Aditi_Patil_jbchls.jpg',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761319198/WhatsApp_Image_2025-10-24_at_20.42.47_soofhg.jpg',
           alt: 'Aditi Patil - Content Head',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -203,7 +215,7 @@ export const APP_DATA = {
         year: "BTech",
         bio: "Leading technical workshops and innovation projects.",
         image: {
-          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752390952/Aayush_Gupta_wjroqw.jpg',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1760025134/aayushgupta_tp6vhm.jpg',
           alt: 'Aayush Gupta - Technical Head',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -227,7 +239,7 @@ export const APP_DATA = {
         id: 10,
         name: "Vansh Katkar",
         position: "Satellite Club Head",
-        year: "BTech",
+        year: "TY",
         image: {
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1752392789/Vansh_Katkar_kofpjq.jpg',
           alt: 'Vansh Katkar-Satellite Club Head',
@@ -242,7 +254,7 @@ export const APP_DATA = {
         position: "Public Relations Head",
         year: "BTech",
         image: {
-          url: '',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753111473/prathmesh_patil_lolhku.jpg',
           alt: 'Prathamesh Patil - Public Relations Head',
           aspectRatio: '3:4',
           fallback: '👤'
@@ -261,15 +273,10 @@ export const APP_DATA = {
         },
         members: [
           {
-            name: "Pratiksha Chaudhari", // Only required field for sub-members
-            position: "Coordinator Nominated Member",
+            name: "Pratiksha Chaudhari & Narayan Yadav", // Only required field for sub-members
+            position: "Coordinator Nominated Members",
             year: "BTech",
             specialization: "Power Electronics"
-          },
-          {
-            name: "Narayan Yadav",
-            position: "Coordinator Nominated Member",
-            year: "BTech",
           }
         ],
         enabled: true
@@ -302,7 +309,7 @@ export const APP_DATA = {
         enabled: true
       },
       IV: {
-        name: "Industrial Visits",
+        name: "Industrial visits and Trainings",
         description: "Professional skill development and certification programs",
         icon: "📚",
         color: "emerald",
@@ -312,51 +319,83 @@ export const APP_DATA = {
     workshops: [
       {
         id: 1,
-        title: "Inaugration of IOT ", // Required
-        date: "2025-07-15", // Required
+        title: "Inauguration of IETE and SSC", // Required
+        date: "2024-09-23", // Required
         time: "10:00 AM - 4:00 PM", // Required
-        description: "Learn to build IoT applications using Arduino and sensors. Hands-on experience with real projects.",
-        venue: "Lab Complex A",
-        instructor: "Dr. Rajesh Kumar",
-        capacity: 30,
-        registered: 18,
-        level: "Beginner",
-        duration: "6 hours",
-        fee: "₹500",
-        prerequisites: "Basic programming knowledge",
-        materials: "Arduino kit will be provided",
-        certificate: "IETE Workshop Certificate",
-        registrationDeadline: "2025-07-10",
+        description: "Inauguration ceramony of IETE and SSC,",
+        venue: "Auditorium",
+        instructor: "Mrs. Leena Bokil",
+        duration: "3 hours",
         tags: ["IoT", "Arduino", "Sensors", "Hands-on"],
-        targetAudience: "2nd year and above",
-        outcomes: ["Build working IoT prototypes", "Understand sensor interfacing", "Learn Arduino programming"],
         image: {
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095083/Innogration_ddmusa.jpg',
-          alt: 'Introduction to IoT Development Workshop',
+          alt: 'Inauguration of IETE',
           aspectRatio: '3:4',
           fallback: '🛠️'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'IoT Development Workshop Details',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095083/Innogration_ddmusa.jpg',
+          alt: 'Inauguration of IETE',
           aspectRatio: '1:1',
           fallback: '🛠️'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564759/IMG_6136_mufvnf.jpg',
+    alt: 'IETE and SSC inauguration - ceremonial lighting of lamp',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564754/IMG_6088_carml2.jpg',
+    alt: 'IETE and SSC inauguration - chief guests on stage during ceremony',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564753/IMG_6151_wepygp.jpg',
+    alt: 'IETE and SSC inauguration - dignitaries addressing the audience',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564753/IMG_6104_okeqbb.jpg',
+    alt: 'IETE and SSC inauguration - formal inauguration proceedings',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564753/IMG_6187_y8uvyi.jpg',
+    alt: 'IETE and SSC inauguration - guest speakers and officials',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564752/IMG_6158_q8jcsj.jpg',
+    alt: 'IETE and SSC inauguration - audience gathering at ceremony',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564752/IMG_6284_hgmdrm.jpg',
+    alt: 'IETE and SSC inauguration - ceremonial unveiling event',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759564751/IMG_6123_pns5y5.jpg',
+    alt: 'IETE and SSC inauguration - official ceremony moment',
+    aspectRatio: '16:9'
+  }
+      ],
         enabled: true
       },
       {
         id: 2,
         title: "PCB Design Workshop",
-        date: "2025-07-22",
+        date: "2025-02-05",
         time: "9:00 AM - 5:00 PM",
-        instructor: "Prof. Priya Sharma",
-        level: "Advanced",
-        fee: "₹800",
+        instructor: "Prof. Shubham Thakur",
+        level: "Basic",
+        fee: "₹200",
         description: "Master PCB design using industry-standard tools. Create professional circuit boards from scratch.",
-        venue: "Electronics Lab",
+        venue: "J201",
         capacity: 25,
         registered: 22,
-        duration: "8 hours",
+        duration: "5 hours",
         prerequisites: "Circuit design basics",
         tags: ["PCB", "Electronics", "Design", "Advanced"],
         image: {
@@ -366,51 +405,174 @@ export const APP_DATA = {
           fallback: '🛠️'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'PCB Design Workshop Details',
-          aspectRatio: '1:1',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095421/PCB_Design_c9nshr.jpg',
+          alt: 'PCB Design Workshop',
+          aspectRatio: '3:4',
           fallback: '🛠️'
         },
+  "gallery": [
+    {
+      "url": "https://res.cloudinary.com/dggl6xbcg/image/upload/v1764224742/pcb_1_gfhryy.jpg",
+      "alt": "PCB Design Workshop",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1759565093/IMG-20250205-WA0016_emf2wl.jpg",
+      "alt": "PCB Design Workshop",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/dggl6xbcg/image/upload/v1764224850/pcb_3_l3y01z.jpg",
+      "alt": "PCB Design Workshop",
+      "aspectRatio": "16:9"
+    }
+  ],
         enabled: true
       },
       {
         id: 3,
-        title: "Basic Electronics",
-        date: "2025-08-01",
-        time: "2:00 PM - 5:00 PM",
-        description: "Introduction to basic electronic components and circuits.",
-        venue: "Lab A",
-        instructor: "Dr. Electronics Expert",
-        level: "Beginner",
-        duration: "3 hours",
-        tags: ["Electronics", "Basics", "Beginner"],
+        title: "Workshop and Competition on LabVIEW",
+        date: "2025-03-27",
+        time: "10:00 AM - 5:00 PM",
+        description: "Hands-on workshop and competition using LabVIEW for measurement and automation.",
+        venue: "J-201",
         image: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222428/16x9_buhwcj.png',
-          alt: 'Basic Electronics Workshop',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759656267/LabView_Workshop_azp5jp.png',
+          alt: 'LabVIEW Workshop and Competition',
           aspectRatio: '3:4',
           fallback: '🛠️'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'Basic Electronics Workshop Details',
-          aspectRatio: '1:1',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759656267/LabView_Workshop_azp5jp.png',
+          alt: 'LabVIEW Workshop and Competition',
+          aspectRatio: '3:4',
           fallback: '🛠️'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658273/IMG-20250327-WA0064_hhvymy.jpg',
+    alt: 'LabVIEW workshop - students learning graphical programming',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658268/IMG-20250327-WA0049_d42ijt.jpg',
+    alt: 'LabVIEW training session - hands-on programming experience',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658215/IMG-20250327-WA0012_vdfrik.jpg',
+    alt: 'LabVIEW workshop - participants working on lab computers',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658210/IMG-20250327-WA0010_zxeysa.jpg',
+    alt: 'LabVIEW session - students engaged in practical exercises',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658202/IMG-20250327-WA0043_oy8mfb.jpg',
+    alt: 'LabVIEW training - instructor demonstrating software features',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658198/IMG-20250327-WA0058_scbve1.jpg',
+    alt: 'LabVIEW workshop - collaborative learning environment',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759658194/IMG-20250327-WA0066_prgbvc.jpg',
+    alt: 'LabVIEW session - students developing virtual instruments',
+    aspectRatio: '16:9'
+  }
+],
         enabled: true
-      }
+      },
     ],
     competitions: [
       {
-        id: 1,
-        title: "Circuit Craft",
-        date: "2025-01-24",
-        time: "2:00 AM - 5:00 PM",
+        id: 4,
+        title: "CIRCUIT CRAFT 3.0",
+        date: "2025-10-16",
+        time: "2:00 PM - 5:00 PM",
         description: "Design innovative electronic circuits to solve real-world problems. Cash prizes for winners.",
-        venue: "Main Auditorium",
+        venue: "J-104",
+        prizes: "₹3,000 Total Prizes",
+        registrationFee: "₹210 per team",
+        teamSize: "1-3 members",
+        duration: "3 hours",
+        tags: ["Hardware", "Electronics", "Competition"],
+        image: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761306971/WhatsApp_Image_2025-10-24_at_17.21.04_1_gapxwz.jpg',
+          alt: 'CIRCUIT CRAFT 3.0',
+          aspectRatio: '1:1',
+          fallback: '🤖'
+        },
+        detailImage: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1761306971/WhatsApp_Image_2025-10-24_at_17.21.04_1_gapxwz.jpg',
+          alt: 'CIRCUIT CRAFT 3.0',
+          aspectRatio: '1:1',
+          fallback: '🤖'
+        },
+        "gallery": [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565284/IMG_2263_lva9qz.jpg',
+    alt: 'Circuit craft project - electronic components and breadboard setup',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565281/IMG_20250124_161118_sc76pv.jpg',
+    alt: 'Circuit craft workshop - students working on electronics project',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565278/IMG_20250124_22462374_u2mixd.jpg',
+    alt: 'Circuit craft demonstration - completed electronic circuit',
+    aspectRatio: '9:16'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565277/IMG20250124143257_sw2arq.jpg',
+    alt: 'Circuit craft activity - hands-on electronics assembly',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565276/IMG-20250124-WA0005_hegdks.jpg',
+    alt: 'Circuit craft session - participants learning circuit design',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565275/IMG-20250124-WA0020_ziulun.jpg',
+    alt: 'Circuit craft project - working prototype with LED components',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565272/IMG20250124174323_tukfrh.jpg',
+    alt: 'Circuit craft workshop - group collaboration on electronics',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565272/IMG20250124150800_e5kz13.jpg',
+    alt: 'Circuit craft event - testing and troubleshooting circuits',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565271/IMG20250124164321_rwxsj2.jpg',
+    alt: 'Circuit craft activity - final project showcase',
+    aspectRatio: '16:9'
+  }
+  ],
+        enabled: true
+      },
+      {
+        id: 1,
+        title: "Circuit Craft 2.0",
+        date: "2025-01-24",
+        time: "2:00 PM - 5:00 PM",
+        description: "Design innovative electronic circuits to solve real-world problems. Cash prizes for winners.",
+        venue: "T302",
         prizes: "₹3000 Total Prize Pool",
         registrationFee: "₹210 per team",
         teamSize: "2-4 members",
-        deadline: "2025-08-03",
+       
         image: {
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095536/Circuir_craft_kks4em.jpg',
           alt: 'Circuit Design Challenge',
@@ -418,145 +580,392 @@ export const APP_DATA = {
           fallback: '🏆'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095536/Circuir_craft_kks4em.jpg',
           alt: 'Circuit Design Challenge',
-          aspectRatio: '1:1',
+          aspectRatio: '3:4',
           fallback: '🏆'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565284/IMG_2263_lva9qz.jpg',
+    alt: 'Circuit craft project - electronic components and breadboard setup',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565281/IMG_20250124_161118_sc76pv.jpg',
+    alt: 'Circuit craft workshop - students working on electronics project',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565278/IMG_20250124_22462374_u2mixd.jpg',
+    alt: 'Circuit craft demonstration - completed electronic circuit',
+    aspectRatio: '9:16'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565277/IMG20250124143257_sw2arq.jpg',
+    alt: 'Circuit craft activity - hands-on electronics assembly',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565276/IMG-20250124-WA0005_hegdks.jpg',
+    alt: 'Circuit craft session - participants learning circuit design',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565275/IMG-20250124-WA0020_ziulun.jpg',
+    alt: 'Circuit craft project - working prototype with LED components',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565272/IMG20250124174323_tukfrh.jpg',
+    alt: 'Circuit craft workshop - group collaboration on electronics',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565272/IMG20250124150800_e5kz13.jpg',
+    alt: 'Circuit craft event - testing and troubleshooting circuits',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759565271/IMG20250124164321_rwxsj2.jpg',
+    alt: 'Circuit craft activity - final project showcase',
+    aspectRatio: '16:9'
+  }
+],
         enabled: true
       },
       {
         id: 2,
         title: "Technical Quiz",
-        date: "2025-08-15",
-        time: "4:00 PM - 5:00 PM",
+        date: "2024-09-20",
+        time: "1:30 onwards",
         description: "Test your electronics knowledge in this fun quiz competition.",
-        venue: "Classroom 101",
-        prizes: "₹5,000 Total Prizes",
+        venue: "Conclave 2",
+        prizes: "₹3,000 Total Prizes",
         teamSize: "Individual",
         tags: ["Quiz", "Electronics", "Competition"],
         image: {
-
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095122/Tech_Quiz_weviyp.jpg',
           alt: 'Technical Quiz',
-          aspectRatio: '16:9',
-
+          aspectRatio: '3:4',
           fallback: '🏆'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095122/Tech_Quiz_weviyp.jpg',
           alt: 'Technical Quiz',
-          aspectRatio: '1:1',
+          aspectRatio: '3:4',
           fallback: '🏆'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567311/IMG_20240920_181822_f4vj6r.jpg',
+    alt: 'Technical Quiz - participants competing in quiz competition',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567308/IMG_20240920_125310_vocvgo.jpg',
+    alt: 'Technical Quiz - teams engaged in challenging questions',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567303/IMG20240920161405_jai2ha.jpg',
+    alt: 'Technical Quiz - students answering technical questions',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567302/IMG20240920130550_jnrx0x.jpg',
+    alt: 'Technical Quiz - quiz master conducting competition',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567299/IMG20240920131517_ns7zej.jpg',
+    alt: 'Technical Quiz - intense competition moments',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567298/IMG20240920161217_rsjrnl.jpg',
+    alt: 'Technical Quiz - audience watching quiz rounds',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567298/IMG_5907_dviguq.jpg',
+    alt: 'Technical Quiz - prize distribution ceremony',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567297/IMG_5895_uui5ek.jpg',
+    alt: 'Technical Quiz - group photo with participants',
+    aspectRatio: '16:9'
+  }
+],
+        enabled: true
+      },
+      {
+        id: 3,
+        title: "HACKROBO",
+        date: "2025-09-19",
+        time: "9:00AM onwards",
+        description: "2-day long national level hardware hackathon focusing on robotics and embedded systems innovation.",
+        venue: "Main Campus",
+        prizes: "Rs. 50,000",
+        teamSize: "3-5 members",
+        duration: "2 days",
+        tags: ["Hardware", "Robotics", "Hackathon", "National Level"],
+        image: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759300637/HackRobo_wlalyz.jpg',
+          alt: 'HACKROBO Hardware Hackathon',
+          aspectRatio: '3:4',
+          fallback: '🤖'
+        },
+        detailImage: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759300637/HackRobo_wlalyz.jpg',
+          alt: 'HACKROBO Hardware Hackathon Details',
+          aspectRatio: '3:4',
+          fallback: '🤖'
+        },
+        gallery: [
+          {
+            url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1763050570/WhatsApp_Image_2025-11-13_at_21.34.38_4_nj9zvl.jpg',
+            alt: 'HACKROBO - hardware hackathon event',
+            aspectRatio: '16:9'
+          },
+          {
+            url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1763050570/WhatsApp_Image_2025-11-13_at_21.34.38_3_zewrek.jpg',
+            alt: 'HACKROBO - participants working on projects',
+            aspectRatio: '16:9'
+          },
+          {
+            url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1763050570/WhatsApp_Image_2025-11-13_at_21.34.37_1_klfpcp.jpg',
+            alt: 'HACKROBO - national level hackathon',
+            aspectRatio: '16:9'
+          }
+        ],
         enabled: true
       }
     ],
     seminars: [
       {
         id: 1,
-        title: "Satalite Club Talk",
-        date: "2024-09-23",
-        time: "3:00 PM - 5:00 PM",
+        title: "Satellite Club Talk",
+        date: "2025-03-06",
+        time: "2:00PM onwards",
         description: "A technical talk hosted by the Satellite Club to explore advancements and opportunities in space technology and satellite communication.",
-        venue: "Main Auditorium",
-        speaker: "Ms Leena Bokil",
+        venue: "Conclave 1",
+        speaker: "Dr. Umesh Shinde",
         attendance: "Free for all students",
-        topics: [, "Hardware Challenges", "Industry Applications"],
+        topics: ["Overview", "Hardware Challenges", "Industry Applications"],
         image: {
-
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095378/satalite_club_talk_xmkus2.jpg',
-          alt: 'Satalite Club Talk',
-          aspectRatio: '16:9',
-
-          fallback: '🎤'
-        },
-        detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'Satalite Club Talk',
-          aspectRatio: '1:1',
-          fallback: '🎤'
-        },
-        enabled: true
-      },
-      {
-        id: 2,
-        title: "AI in Electronics",
-        date: "2025-07-25",
-        time: "2:00 PM - 4:00 PM",
-        speaker: "Industry Expert",
-        description: "Exploring the role of AI in modern electronics and future applications.",
-        venue: "Seminar Hall",
-        attendance: "Free for all students",
-        topics: ["Machine Learning", "Electronics Integration", "Future Trends"],
-        tags: ["AI", "Electronics", "Future Tech"],
-        image: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222428/16x9_buhwcj.png',
-          alt: 'AI in Electronics Seminar',
+          alt: 'Satellite Club Talk',
           aspectRatio: '3:4',
           fallback: '🎤'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'AI in Electronics Seminar Details',
-          aspectRatio: '1:1',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095378/satalite_club_talk_xmkus2.jpg',
+          alt: 'Satellite Club Talk',
+          aspectRatio: '3:4',
           fallback: '🎤'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759648540/IMG-20250610-WA0050_s5yxl6.jpg',
+    alt: 'Satellite Club Talk - expert speaker presenting on satellite technology',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759648540/IMG-20250610-WA0064_rgaesd.jpg',
+    alt: 'Satellite Club Talk - audience engaged in technical presentation',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759648539/IMG-20250610-WA0058_cd1nsi.jpg',
+    alt: 'Satellite Club Talk - interactive session on space technology',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759648537/IMG-20250610-WA0074_htekww.jpg',
+    alt: 'Satellite Club Talk - students learning about satellite systems',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759648536/IMG-20250610-WA0070_zr9gcc.jpg',
+    alt: 'Satellite Club Talk - Q&A session with satellite expert',
+    aspectRatio: '16:9'
+  }
+],
         enabled: true
-      }
+      },
+      {
+  "id": 2,
+  "title": "Spoken Integrity Talk",
+  "date": "2025-08-22",
+  "time": "3:00 PM - 4:30 PM",
+  "description": "A talk on spoken integrity and ethical communication in engineering.",
+  "venue": "Conclave 1",
+  "speaker": "Prof. Priyesh Raghavan",
+  "image": {
+    "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1759656278/Talk_22_aug_25_fcmhqw.png",
+    "alt": "Spoken Integrity Talk",
+    "aspectRatio": "3:4",
+    "fallback": "🎤"
+  },
+  "detailImage": {
+    "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1759656278/Talk_22_aug_25_fcmhqw.png",
+    "alt": "Spoken Integrity Talk",
+    "aspectRatio": "3:4",
+    "fallback": "🎤"
+  },
+  "gallery": [
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309522/9b1bbdcc-d715-4ade-93e3-4031173376de.png",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309537/cf10be3a-f7ac-4390-b18d-aedfbda05495.png",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309510/9a362b91-7a48-4b5c-b856-482250ad4eef.png",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309529/e3598d6b-f96b-468f-8043-cd008c56b357.png",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309494/WhatsApp_Image_2025-11-28_at_11.25.42_7ae1d504_y9nvsi.jpg",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309490/WhatsApp_Image_2025-11-28_at_11.25.10_32c47f89_hyyzdw.jpg",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    },
+    {
+      "url": "https://res.cloudinary.com/djn79ge3m/image/upload/v1764309485/WhatsApp_Image_2025-11-28_at_11.23.44_95428877_neojvg.jpg",
+      "alt": "Spoken Integrity Talk",
+      "aspectRatio": "16:9"
+    }
+  ],
+  "enabled": true
+},
+      {
+        id: 3,
+        title: "Startup Challenges and Breakthrough Talk",
+        date: "2025-01-30",
+        time: "2:00 PM onwards",
+        description: "Discussion on startup challenges and breakthroughs for budding entrepreneurs.",
+        venue: "Auditorium",
+        speaker: "Industry Entrepreneur",
+        image: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759651209/WhatsApp_Image_2025-10-05_at_13.27.54_kzw3ji.jpg',
+          alt: 'Startup Challenges and Breakthrough Talk',
+          aspectRatio: '3:4',
+          fallback: '🎤'
+        },
+        detailImage: {
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759651209/WhatsApp_Image_2025-10-05_at_13.27.54_kzw3ji.jpg',
+          alt: 'Startup Challenges and Breakthrough Talk',
+          aspectRatio: '3:4',
+          fallback: '🎤'
+        },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759655877/1000085223_1203f8a76b9ebad467d65676137a763c-03_02_2025_19_26_28_c410lc.jpg',
+    alt: 'Startup Challenges and Breakthrough - keynote speaker presentation',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759655873/1000085234_56a77fb419f347a8289ccf5d5c378ed2-03_02_2025_18_51_23_jquoj8.jpg',
+    alt: 'Startup Challenges and Breakthrough - entrepreneur sharing insights',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759655870/1000085232_2ff2ad58b6f0fd6725b67938c4d2df37-03_02_2025_18_51_23_dw6xlj.jpg',
+    alt: 'Startup Challenges and Breakthrough - interactive discussion session',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759655866/1000085229_36969452993d780546b75518fbe2bf17-03_02_2025_19_26_28_xfkrpf.jpg',
+    alt: 'Startup Challenges and Breakthrough - audience engagement and Q&A',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759655863/1000085225_65b439b53a923dd1e56e134fab890b86-03_02_2025_18_51_24_wq18xy.jpg',
+    alt: 'Startup Challenges and Breakthrough - networking and collaboration',
+    aspectRatio: '16:9'
+  }
+],
+        enabled: true
+      },
     ],
     IV: [
       {
         id: 1,
-        title: "Industrial Visit",
+        title: "Industrial visit to DIGISAT",
         date: "2025-03-8",
         time: "12:00 AM - 5:00 PM",
-        description: "A professional industrial visit organized by the IETE Committee to bridge academic learning with real-world industry exposure..",
+        description: "DIGISAT - A professional industrial visit organized by the IETE Committee to bridge academic learning with real-world industry exposure.",
         trainer: "Ms. Kavya Reddy",
         certification: "IETE Certificate",
         fee: "₹300",
         image: {
-
           url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095402/Industrial_visit_tlxkop.jpg',
-          alt: 'Industrial Visit',
-          aspectRatio: '16:9',
-
+          alt: 'DIGISAT Industrial Visit',
+          aspectRatio: '4:3',
           fallback: '📚'
         },
         detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'Industrial Visit',
-          aspectRatio: '1:1',
+          url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1753095402/Industrial_visit_tlxkop.jpg',
+          alt: 'DIGISAT Industrial Visit',
+          aspectRatio: '4:3',
           fallback: '📚'
         },
+        gallery: [
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567960/IMG-20250310-WA0211_wr6hby.jpg',
+    alt: 'Industrial visit to DIGISAT - students exploring facility',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567955/IMG-20250310-WA0219_ntvbxs.jpg',
+    alt: 'Industrial visit to DIGISAT - group presentation and demonstration',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567953/IMG-20250310-WA0247_cgb8ht.jpg',
+    alt: 'Industrial visit to DIGISAT - technical equipment showcase',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567953/IMG-20250310-WA0209_fhdhax.jpg',
+    alt: 'Industrial visit to DIGISAT - students observing industrial processes',
+    aspectRatio: '3:2',
+    fit: 'contain'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567952/IMG-20250310-WA0256_rhrmn9.jpg',
+    alt: 'Industrial visit to DIGISAT - facility tour and learning session',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567951/IMG-20250310-WA0265_xrd44d.jpg',
+    alt: 'Industrial visit to DIGISAT - interactive industry experience',
+    aspectRatio: '16:9'
+  },
+  {
+    url: 'https://res.cloudinary.com/djn79ge3m/image/upload/v1759567950/WhatsApp_Image_2025-03-08_at_08.00.26_hwchyk.jpg',
+    alt: 'Industrial visit to DIGISAT - group photo at facility',
+    aspectRatio: '16:9'
+  }
+],
         enabled: true
       },
-      {
-        id: 2,
-        title: "Leadership Workshop",
-        date: "2025-08-05",
-        time: "10:00 AM - 3:00 PM",
-        description: "Develop leadership skills for technical teams and project management.",
-        trainer: "Leadership Expert",
-        venue: "Training Room 2",
-        duration: "5 hours",
-        certification: "Leadership Certificate",
-        fee: "₹400",
-        tags: ["Leadership", "Management", "Skills"],
-        image: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222428/16x9_buhwcj.png',
-          alt: 'Leadership Workshop Training',
-          aspectRatio: '3:4',
-          fallback: '📚'
-        },
-        detailImage: {
-          url: 'https://res.cloudinary.com/dggl6xbcg/image/upload/v1751222106/1x1_of94b1.png',
-          alt: 'Leadership Workshop Training Details',
-          aspectRatio: '1:1',
-          fallback: '📚'
-        },
-        enabled: true
-      }
     ]
   },
 
@@ -725,7 +1134,7 @@ export const getEnabledFaculty = () => APP_DATA.faculty.filter(f => f.enabled !=
 export const getEnabledCommitteeMembers = () => APP_DATA.committee.members.filter(m => m.enabled !== false)
 export const getEnabledEvents = (category) => APP_DATA.events[category]?.filter(e => e.enabled !== false) || []
 export const getExecutiveMembers = () => getEnabledCommitteeMembers().filter(m => 
-  m.position && ['president', 'vice president', 'secretary', 'treasurer'].some(pos => 
+  m.position && ['president', 'vice president', 'secretary', 'vice secretary', 'treasurer', 'vice treasurer'].some(pos => 
     m.position.toLowerCase().includes(pos)
   )
 )
