@@ -155,6 +155,18 @@ export const APP_DATA = {
         enabled: true
       },
       {
+        id: 12,
+        name: "",
+        position: "Vice Secretary",
+        enabled: true
+      },
+      {
+        id: 13,
+        name: "",
+        position: "Vice Treasurer",
+        enabled: true
+      },
+      {
         id: 5,
         name: "Nikita Ekunde",
         position: "Publicity Head",
@@ -1122,7 +1134,7 @@ export const getEnabledFaculty = () => APP_DATA.faculty.filter(f => f.enabled !=
 export const getEnabledCommitteeMembers = () => APP_DATA.committee.members.filter(m => m.enabled !== false)
 export const getEnabledEvents = (category) => APP_DATA.events[category]?.filter(e => e.enabled !== false) || []
 export const getExecutiveMembers = () => getEnabledCommitteeMembers().filter(m => 
-  m.position && ['president', 'vice president', 'secretary', 'treasurer'].some(pos => 
+  m.position && ['president', 'vice president', 'secretary', 'vice secretary', 'treasurer', 'vice treasurer'].some(pos => 
     m.position.toLowerCase().includes(pos)
   )
 )
