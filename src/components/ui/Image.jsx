@@ -22,6 +22,10 @@ const Image = ({
         return 'aspect-[3/4]'
       case '4:3':
         return 'aspect-[4/3]'
+      case '3:2':
+        return 'aspect-[3/2]'
+      case '9:16':
+        return 'aspect-[9/16]'
       case '16:9':
         return 'aspect-video'
       default:
@@ -45,8 +49,25 @@ const Image = ({
     )
   }
 
-  const { url, alt, aspectRatio = '1:1', fallback = '🖼️' } = imageData
+  const { url, alt, aspectRatio = '1:1', fallback = '🖼️', fit = 'cover' } = imageData
   const aspectRatioClass = getAspectRatioClass(aspectRatio)
+
+  const getObjectFitClass = () => {
+    switch (fit) {
+      case 'contain':
+        return 'object-contain'
+      case 'fill':
+        return 'object-fill'
+      case 'none':
+        return 'object-none'
+      case 'scale-down':
+        return 'object-scale-down'
+      default:
+        return 'object-cover'
+    }
+  }
+
+  const objectFitClass = getObjectFitClass()
 
   // If image URL is not provided or image failed to load, show fallback
   if (!url || imageError) {
@@ -90,7 +111,7 @@ const Image = ({
         src={url}
         alt={alt || 'Image'}
         loading={loading}
-        className={`w-full h-full object-cover transition-opacity duration-300 ${imageLoaded ? 'opacity-100' : 'opacity-0'} ${className}`}
+        className={`w-full h-full ${objectFitClass} transition-opacity duration-300 ${imageLoaded ? 'opacity-100' : 'opacity-0'} ${className}`}
         onLoad={() => setImageLoaded(true)}
         onError={() => setImageError(true)}
       />

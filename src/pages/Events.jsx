@@ -1,7 +1,7 @@
 // src/pages/Events.jsx
 import { useNavigate } from 'react-router-dom'
 import { COLORS } from '../constants/colors'
-import { APP_DATA, getEnabledEvents } from '../data/appData'
+import { APP_DATA, getEnabledEvents, getUpcomingEvents } from '../data/appData'
 import Image from '../components/ui/Image'
 
 const Events = () => {
@@ -93,9 +93,9 @@ const Events = () => {
           {/* Additional Info based on event type */}
           {type === 'workshops' && event.fee && (
             <div className="text-xs text-center">
-              <span className={`px-2 py-1 ${COLORS.effects.rounded} ${COLORS.accent.primaryText} bg-red-500/20`}>
+              {/* <span className={`px-2 py-1 ${COLORS.effects.rounded} ${COLORS.accent.primaryText} bg-blue-500/20`}>
                 Fee: {event.fee}
-              </span>
+              </span> */}
             </div>
           )}
           
@@ -150,6 +150,33 @@ const Events = () => {
     )
   }
 
+  const UpcomingSection = () => {
+    const upcomingEvents = getUpcomingEvents(3)
+
+    if (upcomingEvents.length === 0) return null
+
+    return (
+      <section className="mb-16">
+        <div className="flex items-center justify-between mb-8">
+          <div>
+            <h2 className={`${COLORS.typography.heading.lg} ${COLORS.primary.text}`}>
+              Upcoming Events
+            </h2>
+            <p className={`${COLORS.primary.textMuted} text-sm`}>
+              What's coming next at IETE-PCE
+            </p>
+          </div>
+        </div>
+
+        <div className={`${COLORS.layout.grid.cols3} ${COLORS.layout.grid.gap}`}>
+          {upcomingEvents.map((event) => (
+            <EventCard key={`${event.category}-${event.id}`} event={event} type={event.category} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
   // Get enabled categories
   const enabledCategories = Object.keys(eventCategories).filter(
     category => eventCategories[category].enabled
@@ -164,6 +191,9 @@ const Events = () => {
             Events & <span className={COLORS.accent.primaryText}>Activities</span>
           </h1>
         </div>
+
+        {/* Upcoming */}
+        <UpcomingSection />
 
         {/* Event Categories */}
         <div className="space-y-16">

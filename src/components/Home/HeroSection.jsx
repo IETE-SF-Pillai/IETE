@@ -30,41 +30,41 @@ const HeroSection = () => {
         </div>
       </div>
       
-      {/* Red Translucent Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-950/90 via-red-950/40 to-red-900/80"></div>
-      
-      {/* Additional Pattern Overlay for Texture */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,rgba(239,68,68,0.1),transparent_50%)] mix-blend-overlay"></div>
+      {/* Dark Translucent Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-950/90 via-slate-950/40 to-slate-900/80"></div>
       
       {/* Mobile/Tablet Text Content - Hidden on Large Screens */}
       <div className="lg:hidden relative z-20 text-center px-4">
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-4 tracking-tight leading-tight drop-shadow-2xl">
+        {/* <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-4 tracking-tight leading-tight drop-shadow-2xl">
           {siteData.name}
-        </h1>
+        </h1> */}
         
-        <h2 className="text-lg sm:text-xl md:text-2xl font-medium text-slate-200 mb-6 leading-relaxed drop-shadow-lg">
+        <h2 className="text-lg sm:text-xl md:text-2xl font-medium text-slate-200 mt-15 mb-6 leading-relaxed drop-shadow-lg">
           {siteData.fullName}
         </h2>
         
         <p className="text-base sm:text-lg text-slate-300 mb-8 font-light drop-shadow-md max-w-md mx-auto">
-          Excellence in Engineering
+          Learn · Innovate · Collaborate
         </p>
         
-        {/* Simple Buttons for Mobile */}
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-sm mx-auto">
-          <button 
-            onClick={() => scrollToSection('about')}
-            className="px-6 py-3 bg-red-500 hover:bg-red-400 text-white rounded-xl font-semibold transition-all duration-300 drop-shadow-lg"
-          >
-            Join Us
-          </button>
-          <button 
-            onClick={() => scrollToSection('about')}
-            className="px-6 py-3 bg-white/20 hover:bg-white/30 backdrop-blur-sm border border-white/30 text-white rounded-xl font-semibold transition-all duration-300 drop-shadow-lg"
-          >
-            Learn More
-          </button>
-        </div>
+        
+      </div>
+
+      {/* Desktop Text Content - Hidden on Small/Medium Screens */}
+      <div className="hidden lg:block relative z-20 text-center px-8">
+        {/* <h1 className="text-6xl xl:text-7xl 2xl:text-8xl font-black text-white mb-6 tracking-tight leading-tight drop-shadow-2xl">
+          {siteData.name}
+        </h1> */}
+        
+        <h2 className="text-2xl xl:text-3xl 2xl:text-4xl font-medium text-slate-200 mt-35 leading-relaxed drop-shadow-lg">
+          {siteData.fullName}
+        </h2>
+        
+        <p className="text-xl xl:text-2xl text-slate-300 mb-12 font-light drop-shadow-md max-w-2xl mx-auto">
+          Learn · Innovate · Collaborate
+        </p>
+        
+        
       </div>
       
       {/* Bottom Gradient Fade */}

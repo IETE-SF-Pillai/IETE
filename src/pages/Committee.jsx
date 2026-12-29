@@ -151,7 +151,7 @@ const Committee = () => {
         
 
         {/* Artistically Styled Committee Members Grid Box with Frame */}
-        <div className={`max-w-6xl mx-auto mb-12 shadow-2xl ${COLORS.effects.roundedLg} bg-red-800  p-1.5`}>
+        <div className={`max-w-6xl mx-auto mb-12 shadow-2xl ${COLORS.effects.roundedLg} bg-blue-800  p-1.5`}>
           <div
             className={`w-full h-full p-8 sm:p-12 ${COLORS.primary.bgSecondary} ${COLORS.effects.rounded}`}
           > 
@@ -199,11 +199,102 @@ const Committee = () => {
               ))}
             </div>
           </div>
-        </div>
+        </div>
 
-      </div>
-    </div>
-  )
+        {/* Member Details by Teams Section */}
+        <div className="mb-12 sm:mb-16">
+          <div className="text-center mb-8 sm:mb-12">
+            <h2 className={`${COLORS.typography.heading.lg} ${COLORS.primary.text} mb-4 sm:mb-6`}>
+              Team Members
+            </h2>
+            <p className={`${COLORS.primary.textMuted} text-lg max-w-3xl mx-auto`}>
+              Meet our dedicated team members across different departments
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 sm:gap-8">
+            {/* Technical Team */}
+            <div className={`${COLORS.effects.glass} ${COLORS.effects.roundedLg} p-6 ${COLORS.interactive.cardHover}`}>
+              <h3 className={`${COLORS.primary.text} font-bold text-lg mb-4 flex items-center`}>
+                🛠️ Technical Team
+              </h3>
+              <div className="space-y-2">
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Omswaroop Gupta</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Karan S. Gawali</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Rajdeep Maity</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Sameeksha Thorat</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Vaishnavi Gaikwad</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Uddhav Shinde</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Yash Rangra</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Yash Deore</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Atharva Shringarpure</p>
+              </div>
+            </div>
+
+            {/* Graphics Team */}
+            <div className={`${COLORS.effects.glass} ${COLORS.effects.roundedLg} p-6 ${COLORS.interactive.cardHover}`}>
+              <h3 className={`${COLORS.primary.text} font-bold text-lg mb-4 flex items-center`}>
+                🎨 Graphics
+              </h3>
+              <div className="space-y-2">
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Narayan Yadav</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Rutuja Pilankar</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Jyotilipsa Mishra</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Aditya Moon</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Vedant Mishra</p>
+              </div>
+            </div>
+
+            {/* Publicity Team */}
+            <div className={`${COLORS.effects.glass} ${COLORS.effects.roundedLg} p-6 ${COLORS.interactive.cardHover}`}>
+              <h3 className={`${COLORS.primary.text} font-bold text-lg mb-4 flex items-center`}>
+                📢 Publicity
+              </h3>
+              <div className="space-y-2">
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Devika Marathe</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Aditi Vishwakarma</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Shreeya</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Sarvesh Karulkar</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Swarup Kahar</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Aditya M</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Tanishq Salunkhe</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Nakul Patil</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Rutuja Pilankar</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Arya Sachin Gavhale</p>
+              </div>
+            </div>
+
+            {/* Social Media Team */}
+            <div className={`${COLORS.effects.glass} ${COLORS.effects.roundedLg} p-6 ${COLORS.interactive.cardHover}`}>
+              <h3 className={`${COLORS.primary.text} font-bold text-lg mb-4 flex items-center`}>
+                📱 Social Media
+              </h3>
+              <div className="space-y-2">
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Adhil Pillai</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Purva Mali</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Sahil Manve</p>
+              </div>
+            </div>
+
+            {/* Content Team */}
+            <div className={`${COLORS.effects.glass} ${COLORS.effects.roundedLg} p-6 ${COLORS.interactive.cardHover}`}>
+              <h3 className={`${COLORS.primary.text} font-bold text-lg mb-4 flex items-center`}>
+                ✍️ Content Team
+              </h3>
+              <div className="space-y-2">
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Omswaroop Gupta</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Vishal Patil</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Sarvesh Karulkar</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Snehal Mali</p>
+                <p className={`${COLORS.primary.textSecondary} text-sm`}>Asavari Adawadkar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  )
 }
 
 export default Committee
